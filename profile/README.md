@@ -10,7 +10,7 @@ This repository is the **developer landing page** for the alliance. The public s
 | -------------------------- | -------------------------------------------------------------- |
 | Public                     | [osera.finos.org](https://osera.finos.org)                     |
 | Remediation standards      | [standards.osera.finos.org](https://standards.osera.finos.org) |
-| Risk prioritization        | [risknav.osera.finos.org](https://risknav.osera.finos.org)     |
+| Risk prioritization        | [finos-osera.github.io/risk-navigator](https://finos-osera.github.io/risk-navigator) |
 | OSERA Components           | [github.com/finos-osera](https://github.com/finos-osera)       |
 | OSERA Maintained Project   | [github.com/finos-osera-forks](https://github.com/finos-osera-forks)|
 
@@ -21,9 +21,9 @@ Work lives in the `[finos-osera](https://github.com/finos-osera)` GitHub organiz
 ```text
 OSERA (FINOS)
 ├── Public sites
-│   ├── osera.finos.org                 this repo (website/)
-│   ├── standards.osera.finos.org       remediation-standards
-│   └── risknav.osera.finos.org         risk-navigator
+│   ├── osera.finos.org                        this repo (website/)
+│   ├── standards.osera.finos.org              remediation-standards
+│   └── finos-osera.github.io/risk-navigator   risk-navigator
 ├── Software projects
 │   └── risk-navigator                  remediation prioritization tool
 ├── Standards
@@ -42,7 +42,7 @@ OSERA (FINOS)
 
 | Project            | What it is                                                                                                                          | Links                                                                                                              |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| **Risk Navigator** | Decision-enablement tool for ranking vulnerable libraries, seeing estate exposure, and identifying upgrade or backpatch candidates. | [repo](https://github.com/finos-osera/risk-navigator) · [risknav.osera.finos.org](https://risknav.osera.finos.org) |
+| **Risk Navigator** | Decision-enablement tool for ranking vulnerable libraries, seeing estate exposure, and identifying upgrade or backpatch candidates. | [repo](https://github.com/finos-osera/risk-navigator) · [finos-osera.github.io/risk-navigator](https://finos-osera.github.io/risk-navigator) |
 
 
 
@@ -51,7 +51,7 @@ OSERA (FINOS)
 
 | Project                              | What it is                                                                                                                                                                                                      | Links                                                                                                                             |
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| **Remediation / patching standards** | Financial Services grade standards for patch remediation and attesttation. for producing, publishing, and consuming (fork management, provenance, release evidence, VEX/SBOM feeds, recipient test guidance).  | [repo](https://github.com/finos-osera/remediation-standards) · **[standards.osera.finos.org](https://standards.osera.finos.org)** |
+| **Remediation / patching standards** | Financial-services-grade standards for remediation and attestation, and the acceptance gate for a release. The ratified pack is OSERA-SP-0.1.0. | [repo](https://github.com/finos-osera/remediation-standards) · **[standards.osera.finos.org](https://standards.osera.finos.org)** |
 
 
 ### Hardened Open Source Projects library
@@ -65,7 +65,7 @@ Source is public by default. Built, participant-ready artifacts are delivered th
 
 | Task force                | What it is                                                                                                       | Links                                                                                                                                     |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| **Operations Task Force** | Working repository for operational coordination of the alliance (process, intake, and cross-project operations). | [repo](https://github.com/finos-osera/operations-taskforce) · [issue tracker](https://github.com/finos-osera/operations-taskforce/issues) |
+| **Operations Task Force** | Weekly meeting on Wednesdays at 9am EST with the OSERA team and other members, the private list, #osera-operations, and the private issues. | [repo](https://github.com/finos-osera/operations-taskforce) · [issues](https://github.com/finos-osera/operations-taskforce/issues) · [#osera-operations](https://finos-lf.slack.com/archives/C0BRQRG9E6S) · [private list](mailto:osera-operations-tf-private@lists.finos.org) |
 
 
 ## Get involved
